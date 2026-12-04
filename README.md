@@ -1,2 +1,3 @@
 # my-first-project
-darbs
+mani sauc Liene
+tas ir mans projekts
